@@ -1,5 +1,5 @@
 
-[Statement about AC30FH34RTS, AKA "Divinity" (now @puppipilled), please be aware of this person's actions. Doc by Shanty.](https://rentry.co/statementregardingdivinity)
+[Statement about AC30FH34RTS, AKA "Divinity" (now @puppipilled/@5tanny), please be aware of this person's actions. Made by Shanty.](https://rentry.co/puppipilled5tanny)
 
 
 ![untitled275-20261031132937.avif](https://user17194.na.imgto.link/public/20261031/a15eed8d71d0fce57ef069ae-untitled275-20261031132937.avif)
